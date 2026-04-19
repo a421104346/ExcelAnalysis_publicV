@@ -4,6 +4,12 @@ This project is a local-first Streamlit application for employee management, wor
 
 No external API is required. All business data is processed locally and stored in SQLite.
 
+## Project Background
+
+I originally built this as a small utility for a friend.
+The first version was written in Chinese and relied on a specific Excel template format.
+This repository version is an English showcase/demo only.
+
 ## Features
 
 ### 👥 Employee Management
