@@ -1,0 +1,51 @@
+# Work Records & Payroll Tool - Project Rules
+
+## Project Principles
+1. Keep implementation simple and maintainable.
+2. Process all business data locally (no external API dependency).
+3. Favor deterministic behavior and clear error messages.
+4. Keep user-facing UI copy concise and in English.
+
+## Environment
+- OS: Windows (PowerShell).
+- Use `;` as command separator in PowerShell.
+- Keep comments and docs in English.
+
+## Removed Capabilities (Do Not Reintroduce)
+- AI/LLM integration.
+- External API-dependent workflows.
+- Complex autonomous reasoning layers.
+
+## Architecture
+- `app.py`: app entrypoint and navigation.
+- `config.py`: environment-backed config values only.
+- `pages/`: page-level UI and flow.
+- `utils/`: reusable business utilities.
+- `data/`: local SQLite files (gitignored).
+- `logs/`: runtime logs.
+
+## Coding Standards
+- Follow PEP 8.
+- Prefer clear names over short names.
+- Keep page files UI-focused; move logic into `utils/`.
+- Return new DataFrames instead of mutating source when possible.
+
+## Error Handling
+- Use `ErrorHandler` for user-facing errors.
+- Log important operations and failures via `logger`.
+
+## Dependencies
+- Keep dependency list minimal.
+- Avoid heavy frameworks unless strictly required.
+
+## Security
+- Never hardcode secrets in code.
+- Validate file format and input constraints.
+- Do not commit `.env`, databases, or logs.
+
+## Testing Checklist (manual)
+- Employee CRUD works.
+- Work-record import/entry/edit/filter works.
+- Statistics page reflects confirmed records correctly.
+- Salary calculation auto-fill and custom formula behave correctly.
+- Export and error states are user-friendly.

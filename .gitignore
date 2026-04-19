@@ -1,0 +1,15 @@
+__pycache__/
+*.log
+exports/
+data/
+.env
+.venv
+venv/
+*.pyc
+
+# PyInstaller build artifacts
+build/
+build_v0_2/
+dist/
+release/
+*.spec.bak
